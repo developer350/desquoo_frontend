@@ -192,5 +192,98 @@
     .swal2-container {
         z-index: 1000000 !important;
     }
+
+    /* Header navbar single-line & logo spacing fix */
+    #Header .QckMenu li a {
+        white-space: nowrap;
+    }
+
+    @media only screen and (min-width: 992px) {
+        #Header .MainFlx {
+            padding: 0 28px;
+        }
+        #Header .lSide {
+            padding-right: 12px;
+        }
+        #Header .RSide {
+            padding-left: 12px;
+        }
+        #Header .QckMenu li a {
+            font-size: 11.5px;
+            padding: 20px 6px;
+        }
+        #Header.StickY .QckMenu li a {
+            padding: 21px 6px;
+        }
+        #Header .RSide .btnWrap .item {
+            padding: 0 5px;
+        }
+        #Header .RSide .search-wrapper {
+            margin-right: 8px;
+        }
+    }
+
+    @media only screen and (min-width: 1200px) {
+        #Header .MainFlx {
+            padding: 0 36px;
+        }
+        #Header .lSide {
+            padding-right: 16px;
+        }
+        #Header .RSide {
+            padding-left: 16px;
+        }
+        #Header .QckMenu li a {
+            font-size: 12.5px;
+            padding: 22px 7px;
+        }
+        #Header.StickY .QckMenu li a {
+            padding: 21px 7px;
+        }
+        #Header .RSide .btnWrap .item {
+            padding: 0 6px;
+        }
+        #Header .RSide .search-wrapper {
+            margin-right: 10px;
+        }
+    }
+
+    @media only screen and (min-width: 1441px) {
+        #Header .MainFlx {
+            padding: 0 56px;
+        }
+        #Header .lSide {
+            padding-right: 24px;
+        }
+        #Header .RSide {
+            padding-left: 24px;
+        }
+        #Header .QckMenu li a {
+            font-size: 14.5px;
+            padding: 30px 10px;
+        }
+        #Header.StickY .QckMenu li a {
+            padding: 21px 10px;
+        }
+        #Header .RSide .btnWrap .item {
+            padding: 0 10px;
+        }
+    }
+
+    @media only screen and (min-width: 1771px) {
+        #Header .MainFlx {
+            padding: 0 74px;
+        }
+        #Header .QckMenu li a {
+            font-size: 17px;
+            padding: 40px 12px;
+        }
+        #Header.StickY .QckMenu li a {
+            padding: 21px 12px;
+        }
+        #Header .RSide .btnWrap .item {
+            padding: 0 12px;
+        }
+    }
 </style>
 @stack('css')
