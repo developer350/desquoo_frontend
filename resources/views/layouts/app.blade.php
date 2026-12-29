@@ -25,6 +25,13 @@
     fbq('track', 'PageView');
     </script>
     <!-- End Meta Pixel Code -->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=AW-617011079"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
 </head>
 
 <body class="{{ request()->routeIs('home') ? 'isHome' : '' }} {{ request()->routeIs('custom-page') ? 'smartDesk' : '' }}">
